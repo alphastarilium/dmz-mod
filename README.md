@@ -24,6 +24,8 @@ Balancing/New Features
 - Ruthenian, Moroccan, Breton, and Burgundian ideas updated
 - Colonist added to the ideas of Brunei and Madyas
 - Prussian ideas nerfed (Morale & ICA) & militarization reworked
+- Prussian Monarchy gov cap debuff significantly reduced
+- Brandenburg ideas buffed
 - Ideas of Persia & Ottomans reworked
 - Zoroastrian Shirvan monument nerfed 
 - Scaling trade efficiency debuff applied/scaled with each age
